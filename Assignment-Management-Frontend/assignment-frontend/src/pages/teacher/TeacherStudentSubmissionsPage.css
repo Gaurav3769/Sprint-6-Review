@@ -1,0 +1,74 @@
+.teacher-student-submissions-page {
+  padding: 20px;
+}
+
+.student-search-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.student-search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  outline: none;
+}
+
+.search-btn {
+  background: #4b7bec;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background: #3867d6;
+}
+
+.student-results {
+  margin-top: 12px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.student-result-item {
+  padding: 12px;
+  cursor: pointer;
+  background: #1f1f1f;
+  border-bottom: 1px solid #333;
+}
+
+.student-result-item:hover {
+  background: #2b2b2b;
+}
+
+.student-result-item p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #bbb;
+}
+
+.selected-student-box {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #202940;
+  border: 1px solid #3b4a75;
+}
+
+.selected-student-box h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.selected-student-box p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: white;
+}

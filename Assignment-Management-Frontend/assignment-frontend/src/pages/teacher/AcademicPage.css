@@ -1,0 +1,191 @@
+
+.academics-page .page-header {
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.academics-page .page-title {
+  font-size: 38px;
+  font-weight: 700;
+  color: white;
+}
+
+.academics-page .page-subtitle {
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.academics-page .section-card {
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+}
+
+.academics-page .section-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 18px;
+}
+
+.academics-page .form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.academics-page .form-row input,
+.academics-page .form-row select {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.35);
+  color: white;
+  outline: none;
+}
+
+.academics-page .form-row input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.academics-page .primary-btn {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.academics-page .primary-btn:hover {
+  background: #1e40af;
+}
+
+.academics-page .list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.academics-page .mini-card {
+  padding: 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.academics-page .mini-card h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.academics-page .mini-card p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+}
+
+.academics-page .mini-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.academics-page .btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.academics-page .edit-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.academics-page .delete-btn {
+  background: #dc2626;
+  color: white;
+}
+
+
+.academics-page .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.academics-page .modal-box {
+  width: 500px;
+  max-width: 90%;
+  background: #0b1220;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+}
+
+.academics-page .modal-box h2 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.academics-page .input-group {
+  margin-bottom: 15px;
+}
+
+.academics-page .input-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.academics-page .input-group input,
+.academics-page .input-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.35);
+  color: white;
+  outline: none;
+}
+
+.academics-page .input-group textarea {
+  height: 90px;
+  resize: none;
+}
+
+.academics-page .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.academics-page .cancel-btn {
+  background: #374151;
+  color: white;
+}
+
+.academics-page .save-btn {
+  background: #2563eb;
+  color: white;
+}

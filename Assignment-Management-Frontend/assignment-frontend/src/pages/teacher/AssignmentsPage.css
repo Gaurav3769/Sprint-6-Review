@@ -1,0 +1,325 @@
+
+.assignments-page .page-header {
+  background: rgba(10, 16, 36, 0.95);
+  border-radius: 18px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.assignments-page .page-title {
+  margin: 0;
+  font-size: 32px;
+  color: white;
+}
+
+.assignments-page .page-subtitle {
+  margin-top: 8px;
+  color: #cbd3ff;
+  font-size: 14px;
+}
+
+.assignments-page .primary-btn {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(90deg, #1a4fff, #3a6bff);
+  color: white;
+}
+
+.assignments-page .section-card {
+  margin-top: 25px;
+  background: rgba(10, 16, 36, 0.95);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.assignments-page .section-title {
+  margin-top: 0;
+  font-size: 22px;
+  color: white;
+}
+
+.assignments-page .loading-text {
+  margin-top: 15px;
+  color: #cbd3ff;
+}
+
+.assignments-page .assignment-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.assignments-page .assignment-card {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0px 0px 18px rgba(0, 0, 0, 0.6);
+}
+
+.assignments-page .assignment-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: white;
+}
+
+.assignments-page .meta {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #cbd3ff;
+}
+
+.assignments-page .badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 10px;
+  background: rgba(58, 107, 255, 0.2);
+  color: #3a6bff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.assignments-page .btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.assignments-page .btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.assignments-page .edit-btn {
+  background: #1a4fff;
+  color: white;
+}
+
+.assignments-page .target-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.assignments-page .delete-btn {
+  background: linear-gradient(135deg, #e25c5c, #c16666);
+  color: white;
+}
+
+.assignments-page .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.page-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: 0.2s;
+}
+
+.page-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-info {
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 600;
+}
+
+
+.assignments-page .modal-box {
+  width: 520px;
+  background: rgba(10, 16, 36, 0.98);
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.8);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.assignments-page .modal-box h2 {
+  margin: 0;
+  color: white;
+}
+
+.assignments-page .modal-subtitle {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #cbd3ff;
+}
+
+.assignments-page .modal-form {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.assignments-page .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.assignments-page .input-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #d7dcff;
+}
+
+.assignments-page .input-group input,
+.assignments-page .input-group textarea,
+.assignments-page .input-group select {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.assignments-page .input-group textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+.assignments-page .modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.assignments-page .cancel-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.assignments-page .save-btn {
+  background: linear-gradient(90deg, #1a4fff, #3a6bff);
+  color: white;
+}
+
+.assignments-page .targets-box {
+  margin-top: 10px;
+  padding: 15px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.assignments-page .target-title {
+  margin: 0;
+  font-size: 16px;
+  color: white;
+}
+
+.assignments-page .target-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.assignments-page .add-target-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 11px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(58, 107, 255, 0.2);
+  color: #3a6bff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.assignments-page .target-list {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.assignments-page .target-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 13px;
+  color: #cbd3ff;
+}
+
+.assignments-page .target-item p {
+  margin: 0;
+}
+
+.assignments-page .remove-target-btn {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-weight: 600;
+}
+
+.badge.expired {
+  background: #555;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.badge.green {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #166534;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+

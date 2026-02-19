@@ -1,0 +1,94 @@
+.mcq-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #0b1220;
+  color: white;
+}
+
+.mcq-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.mcq-header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+.back-btn {
+  background: #1f2a44;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: auto;
+}
+
+.back-btn:hover {
+  background: #2d3a5f;
+}
+
+.mcq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mcq-card {
+  background: #111a2e;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mcq-card h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.mcq-card label {
+  display: block;
+  margin: 8px 0;
+  font-size: 16px;
+  color: #d6d6d6;
+  cursor: pointer;
+}
+
+.mcq-card input[type="radio"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+.submit-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #1d4ed8;
+}
+.timer-box {
+  background: #1f2a44;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
+
+.timer-box span {
+  color: #60a5fa;
+}

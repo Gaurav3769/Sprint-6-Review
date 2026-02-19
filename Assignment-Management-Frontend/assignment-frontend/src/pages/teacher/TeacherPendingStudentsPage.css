@@ -1,0 +1,210 @@
+.pending-page {
+  width: 100%;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.pending-page .page-header {
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.65);
+}
+
+.pending-page .page-title {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 800;
+  color: white;
+}
+
+.pending-page .page-subtitle {
+  margin-top: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.pending-page .section-card {
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.65);
+}
+
+.pending-page .section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 18px;
+}
+
+.pending-page .loading-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.pending-page .pending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.pending-page .pending-card {
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.55);
+  transition: 0.2s ease;
+}
+
+.pending-page .pending-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.pending-page .pending-card h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: white;
+}
+
+.pending-page .meta {
+  margin-top: 10px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.pending-page .btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.pending-page .assign-btn {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+}
+
+.pending-page .assign-btn:hover {
+  opacity: 0.9;
+}
+
+.pending-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.pending-modal-box {
+  width: 550px;
+  max-width: 92%;
+  background: rgba(10, 16, 36, 0.98);
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.85);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.pending-modal-box h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  color: white;
+}
+
+.pending-modal-box .modal-subtitle {
+  margin-top: 10px;
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.pending-modal-box .input-group {
+  margin-bottom: 15px;
+}
+
+.pending-modal-box .input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.pending-modal-box select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.35);
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.pending-modal-box .batch-box {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pending-modal-box .batch-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.pending-modal-box .batch-item input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.pending-modal-box .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.pending-modal-box .cancel-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.pending-modal-box .save-btn {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+}
+
+.pending-modal-box .cancel-btn:hover,
+.pending-modal-box .save-btn:hover {
+  opacity: 0.9;
+}
